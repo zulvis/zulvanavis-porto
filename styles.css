@@ -361,3 +361,4 @@ body[data-page="contact"] .site-footer{flex:0 0 auto;padding:12px 0 0}
   body[data-page="contact"] .contact-method-copy>span{font-size:9px}
   body[data-page="contact"] .site-footer{padding-top:7px}
 }
+.record-links{display:flex;flex-wrap:wrap;gap:8px 16px}
